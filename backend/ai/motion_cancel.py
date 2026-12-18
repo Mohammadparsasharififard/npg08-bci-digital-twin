@@ -37,7 +37,7 @@ class LMSFilter:
         ref = np.atleast_2d(ref)
         n = x.size
         out = np.empty(n)
-        history = np.zeros((self.n_ref, self.n_taps))
+        history = np.zeros((ref.shape[0], self.n_taps))
         for i in range(n):
             history = np.concatenate([ref[:, i : i + 1], history[:, :-1]], axis=1)
             r = history.T.reshape(-1)  # tap-major: [ref(i), ref(i-1), ...]
@@ -67,7 +67,7 @@ class RLSFilter:
         ref = np.atleast_2d(ref)
         n = x.size
         out = np.empty(n)
-        history = np.zeros((self.n_ref, self.n_taps))
+        history = np.zeros((ref.shape[0], self.n_taps))
         for i in range(n):
             history = np.concatenate([ref[:, i : i + 1], history[:, :-1]], axis=1)
             r = history.T.reshape(-1)
@@ -117,7 +117,11 @@ def cancel_motion(
     """
     ref = imu_reference(gyro, accel, fs, fs_imu, signal.size)
     n = signal.size
-    filt = RLSFilter(6, n_taps) if method == "rls" else LMSFilter(6, n_taps)
+    filt = (
+        RLSFilter(ref.shape[0], n_taps)
+        if method == "rls"
+        else LMSFilter(ref.shape[0], n_taps)
+    )
     clean = filt.process(signal[:n], ref[:, :n])
     return {"clean": clean, "artifact": signal[:n] - clean}
 
@@ -153,7 +157,7 @@ class MultiOutputRLS:
         Returns the cleaned (n_out, n) signals, causally."""
         n = x.shape[1]
         out = np.empty_like(x)
-        history = np.zeros((self.n_ref, self.n_taps))
+        history = np.zeros((ref.shape[0], self.n_taps))
         for i in range(n):
             history = np.concatenate([ref[:, i : i + 1], history[:, :-1]], axis=1)
             r = history.T.reshape(-1)

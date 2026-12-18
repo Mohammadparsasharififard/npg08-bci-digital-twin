@@ -35,55 +35,55 @@ ERROR: No footprint for ELECTRODE-HARNESS-20P/J2 added at /home/z/my-project/npg
 ERROR: No footprint for MAG-AFE-B2B-15P/J3 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
 ERROR: No footprint for PROG-6P/J4 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
 WARNING: Missing tag on USB4105-GF-A instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag Z7O1PkMOYj generated for USB4105-GF-A.
+WARNING: Random tag 2H7oyFAzx_ generated for USB4105-GF-A.
 WARNING: Missing tag on 5.1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 0BZLNPQG86 generated for 5.1k.
+WARNING: Random tag 7OmmGd2cCO generated for 5.1k.
 WARNING: Missing tag on 5.1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 7KPiTTNiZ3 generated for 5.1k.
+WARNING: Random tag _GSqf7gyDt generated for 5.1k.
 WARNING: Missing tag on MCP73831T-2ACI_OT instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 4c5phftrN7 generated for MCP73831T-2ACI_OT.
+WARNING: Random tag CBfb8YfsAq generated for MCP73831T-2ACI_OT.
 WARNING: Missing tag on 2k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag Dn1bZe7KrL generated for 2k.
+WARNING: Random tag NtRkZWey7H generated for 2k.
 WARNING: Missing tag on TPS22965DSGR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag S3h4b1nQjk generated for TPS22965DSGR.
+WARNING: Random tag KhsDRqC4AX generated for TPS22965DSGR.
 WARNING: Missing tag on TPS7A2033PDBVR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 5vnF6dEWfN generated for TPS7A2033PDBVR.
+WARNING: Random tag sgbvGmEuOX generated for TPS7A2033PDBVR.
 WARNING: Missing tag on 1u instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag DE3QrtKUWF generated for 1u.
+WARNING: Random tag gvt4z2xkKE generated for 1u.
 WARNING: Missing tag on 1u instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag CSRG1ng2nM generated for 1u.
+WARNING: Random tag QDIDYVj3YT generated for 1u.
 WARNING: Missing tag on B0505S-1WR3 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 7vQXuIsPMC generated for B0505S-1WR3.
+WARNING: Random tag Ijum1qsJvX generated for B0505S-1WR3.
 WARNING: Missing tag on ESP32-S3-WROOM-1-N8R8 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag IKkZgGlSbM generated for ESP32-S3-WROOM-1-N8R8.
+WARNING: Random tag lmuKgWn6_t generated for ESP32-S3-WROOM-1-N8R8.
 WARNING: Missing tag on ASTX-H10.000MHZ-T instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag Pjftm2IbVx generated for ASTX-H10.000MHZ-T.
+WARNING: Random tag fcm95fEk74 generated for ASTX-H10.000MHZ-T.
 WARNING: Missing tag on 10n instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag _O2PBZdxD2 generated for 10n.
+WARNING: Random tag ZRA4L2ZzZT generated for 10n.
 WARNING: Missing tag on ADS1299IPAG instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag bUzkMbe0sU generated for ADS1299IPAG.
+WARNING: Random tag sJUbCkM0RD generated for ADS1299IPAG.
 WARNING: Missing tag on ADUM1402ARWZ instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 6cP0xXzyRF generated for ADUM1402ARWZ.
+WARNING: Random tag oIE6nNAW_B generated for ADUM1402ARWZ.
 WARNING: Missing tag on ADUM1402ARWZ instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag fDod0io2HP generated for ADUM1402ARWZ.
+WARNING: Random tag j4nk6EucfP generated for ADUM1402ARWZ.
 WARNING: Missing tag on 1M instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag BkkXEk5QT3 generated for 1M.
+WARNING: Random tag IiKqgOw1Sc generated for 1M.
 WARNING: Missing tag on 4.7k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag I63T0mWW9N generated for 4.7k.
+WARNING: Random tag RzeqhPDuKs generated for 4.7k.
 WARNING: Missing tag on 4.7k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag Qrqsdwqi3W generated for 4.7k.
+WARNING: Random tag jgacfn2Lix generated for 4.7k.
 WARNING: Missing tag on ICM-20948 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 31HoyysULf generated for ICM-20948.
+WARNING: Random tag 44GjZeafEm generated for ICM-20948.
 WARNING: Missing tag on MAX30102ETI+ instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag UiCcCEVvRn generated for MAX30102ETI+.
+WARNING: Random tag jFDsImfGb1 generated for MAX30102ETI+.
 WARNING: Missing tag on MLX90614ESF-DCI instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag gZ6WTNbKQk generated for MLX90614ESF-DCI.
+WARNING: Random tag QpvDZbAwOI generated for MLX90614ESF-DCI.
 WARNING: Missing tag on ELECTRODE-HARNESS-20P instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag VkGgJhDBZC generated for ELECTRODE-HARNESS-20P.
+WARNING: Random tag NFvqe58sAL generated for ELECTRODE-HARNESS-20P.
 WARNING: Missing tag on MAG-AFE-B2B-15P instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag uhcHt6k6lJ generated for MAG-AFE-B2B-15P.
+WARNING: Random tag YRt9eXex0L generated for MAG-AFE-B2B-15P.
 WARNING: Missing tag on PROG-6P instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag B3kJOTrtmx generated for PROG-6P.
+WARNING: Random tag UT_G12vK2y generated for PROG-6P.
 WARNING: Missing tag on  instantiated at /home/z/my-project/npg08/<frozen importlib._bootstrap>:488.
 INFO: 56 warnings found while generating netlist.
 INFO: 25 errors found while generating netlist.

@@ -44,73 +44,73 @@ ERROR: No footprint for DRV8837CDSGR/U11 added at /home/z/my-project/npg08/hardw
 ERROR: No footprint for SHAKE-COIL/L_SHAKE added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
 ERROR: No footprint for MAIN-B2B-15P/J5 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
 WARNING: Missing tag on METGLAS-2714A instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag IpAjLU6bc9 generated for METGLAS-2714A.
+WARNING: Random tag LlPO05kku9 generated for METGLAS-2714A.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 8WY69O3Mqa generated for TMR2901.
+WARNING: Random tag 7JOe9Hvovb generated for TMR2901.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag DAmD3Uzsk4 generated for TMR2901.
+WARNING: Random tag E684ybpChp generated for TMR2901.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag BEwMjrkNqf generated for TMR2901.
+WARNING: Random tag 4Op_TS8Nmq generated for TMR2901.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag PBgKsUVnse generated for TMR2901.
+WARNING: Random tag hyttOLasxc generated for TMR2901.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag PPjm6qctYJ generated for TMR2901.
+WARNING: Random tag ZTYq51Mjq0 generated for TMR2901.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag uwpMKs5shM generated for TMR2901.
+WARNING: Random tag fXWOXfSy0p generated for TMR2901.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag W4KEG3msHV generated for TMR2901.
+WARNING: Random tag Ta4nxUHqxA generated for TMR2901.
 WARNING: Missing tag on TMR2901 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag Ik9zCuFImr generated for TMR2901.
+WARNING: Random tag 6eKWV6Utu8 generated for TMR2901.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag W7bfmw4QNn generated for INA333AIDGKR.
+WARNING: Random tag 7BpCGiIfso generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag WiTOF0o2MC generated for 1k.
+WARNING: Random tag Fph4fEeiyQ generated for 1k.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag ZHS3E1Ktsi generated for INA333AIDGKR.
+WARNING: Random tag zIcOgR2_BZ generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag oUUxyKD17A generated for 1k.
+WARNING: Random tag Z6euw1g1mg generated for 1k.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag hnDJFTbafE generated for INA333AIDGKR.
+WARNING: Random tag r6sSo1rSMr generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 86TaoFeUHi generated for 1k.
+WARNING: Random tag tpk8a8164e generated for 1k.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 6SG6Zx9ERF generated for INA333AIDGKR.
+WARNING: Random tag QHJEvZmrXI generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag GWvL4D7C1U generated for 1k.
+WARNING: Random tag ztXqjUpu3w generated for 1k.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag ttpPYd6sLj generated for INA333AIDGKR.
+WARNING: Random tag cPtWMY_rgO generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag U8yCvWcB19 generated for 1k.
+WARNING: Random tag x3MUjgWy1U generated for 1k.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag eB7znrjT7v generated for INA333AIDGKR.
+WARNING: Random tag Z7XlDJ7h0x generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 8N9r0e0KH_ generated for 1k.
+WARNING: Random tag 26QWCjY5GE generated for 1k.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag o6ZywIh2RD generated for INA333AIDGKR.
+WARNING: Random tag ZXNptPVOcj generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag fl_eWYDjGO generated for 1k.
+WARNING: Random tag egLjLehgKw generated for 1k.
 WARNING: Missing tag on INA333AIDGKR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag h7DshzIywM generated for INA333AIDGKR.
+WARNING: Random tag hdTI8_WQfC generated for INA333AIDGKR.
 WARNING: Missing tag on 1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag TSFBxoYT7F generated for 1k.
+WARNING: Random tag 8evjtLoD5s generated for 1k.
 WARNING: Missing tag on DRV2700RGPR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag XormZumIKF generated for DRV2700RGPR.
+WARNING: Random tag OB5TLYKOtz generated for DRV2700RGPR.
 WARNING: Missing tag on 1u instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag cAaFHndkru generated for 1u.
+WARNING: Random tag L28D9UW1Dd generated for 1u.
 WARNING: Missing tag on PZT-5A-STACK instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag jv3DnFUEL4 generated for PZT-5A-STACK.
+WARNING: Random tag K8QnTiIJAB generated for PZT-5A-STACK.
 WARNING: Missing tag on PZT-5A-STACK instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag YW36MgOPLB generated for PZT-5A-STACK.
+WARNING: Random tag i9CdfUZ1Qr generated for PZT-5A-STACK.
 WARNING: Missing tag on DRV2700RGPR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag VlNYuksRM2 generated for DRV2700RGPR.
+WARNING: Random tag O6Fsy9aJNz generated for DRV2700RGPR.
 WARNING: Missing tag on 1u instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag eZA0tfVhRs generated for 1u.
+WARNING: Random tag UpWPOhHFe0 generated for 1u.
 WARNING: Missing tag on DRV8837CDSGR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag 5iKc0Ljx4l generated for DRV8837CDSGR.
+WARNING: Random tag UR_Fb_5boU generated for DRV8837CDSGR.
 WARNING: Missing tag on SHAKE-COIL instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag Z6DIcZA_Nz generated for SHAKE-COIL.
+WARNING: Random tag 3hUAlckCgU generated for SHAKE-COIL.
 WARNING: Missing tag on MAIN-B2B-15P instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
-WARNING: Random tag jIbvacu596 generated for MAIN-B2B-15P.
+WARNING: Random tag hQovuOgsnj generated for MAIN-B2B-15P.
 WARNING: Missing tag on  instantiated at /home/z/my-project/npg08/<frozen importlib._bootstrap>:488.
 INFO: 74 warnings found while generating netlist.
 INFO: 34 errors found while generating netlist.
