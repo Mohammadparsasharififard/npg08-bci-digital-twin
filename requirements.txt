@@ -1,0 +1,25 @@
+# --- Core scientific stack -------------------------------------------------
+numpy>=1.26
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.8
+scikit-learn>=1.3
+mne>=1.6
+
+# --- AI pipeline ------------------------------------------------------------
+# CPU-only wheel (much smaller than the default CUDA bundle):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+
+# --- Virtual Lab backend -----------------------------------------------------
+fastapi>=0.110
+uvicorn>=0.29
+websockets>=12.0
+httpx>=0.27
+
+# --- QA ----------------------------------------------------------------------
+pytest>=8.0
+ruff>=0.4
+
+# --- Hardware netlist generation ---------------------------------------------
+skidl>=1.2.0

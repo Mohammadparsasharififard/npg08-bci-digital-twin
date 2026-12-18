@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "npg08-bci-digital-twin"
+version = "1.0.0"
+description = "NPG-08 Multimodal BCI Digital Twin: 3D physics simulation, AI fusion pipeline, hardware design and interactive Virtual Lab"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "NPG-08 Project" }]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "matplotlib>=3.8",
+    "scikit-learn>=1.3",
+    "mne>=1.6",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "websockets>=12.0",
+]
+
+[project.optional-dependencies]
+ai = ["torch>=2.2"]
+dev = ["pytest>=8.0", "httpx>=0.27", "ruff>=0.4"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = ["paper_outputs"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "N", "UP", "B", "A", "C4", "SIM", "RUF"]
+ignore = [
+    "SIM108",  # ternary rewrites can hurt scientific readability
+    "B008",    # FastAPI dependency injection uses call defaults by design
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["N802", "N803", "N806"]  # uppercase math-style locals are fine in tests
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+    "ignore::UserWarning",
+]

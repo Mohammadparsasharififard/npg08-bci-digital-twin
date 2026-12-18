@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Test / QA
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Simulation caches (large generated raw buffers only; the actual
+# paper_outputs tables and figures ARE tracked on purpose)
+*.fif
+*.npy
+*.npz
+data_cache/
+
+# Frontend build artifacts
+node_modules/
+.next/
+
+# Hardware tooling backups
+*.kicad_pcb
+*.bak
+*-backups/
+fp-info-cache
