@@ -36,6 +36,7 @@ from backend.physics.head_model import (
     OCCIPITAL_ALPHA,
     V1,
     V4,
+    CorticalSource,
     HeadModel,
 )
 from backend.physics.magnetic_sim import ChopperConfig
@@ -79,10 +80,10 @@ class SubjectConfig:
     p300_gain: float = 1.0
     blink_rate_hz: float = 0.25
     fnirs_lag_s: float = 1.5            # hemodynamic delay
-    fnirs_hbo_uM: float = 0.8
+    fnirs_hbo_uM: float = 0.5
     thermal_drift_c_per_min: float = 0.03
     pupil_baseline_mm: float = 4.2
-    pupil_dilation_mm: float = 0.4
+    pupil_dilation_mm: float = 0.18
     # magnetic module
     chopper: ChopperConfig = field(default_factory=ChopperConfig)
 
@@ -102,13 +103,13 @@ class SubjectConfig:
             motion_tremor_deg=float(rng.uniform(0.05, 0.3)),
             alpha_nm=float(rng.uniform(30, 90)),
             mu_nm=float(rng.uniform(20, 45)),
-            p300_gain=float(rng.uniform(0.7, 1.4)),
+            p300_gain=float(rng.uniform(0.5, 1.2)),
             blink_rate_hz=float(rng.uniform(0.1, 0.45)),
             fnirs_lag_s=float(rng.uniform(1.0, 2.0)),
-            fnirs_hbo_uM=float(rng.uniform(0.4, 1.3)),
+            fnirs_hbo_uM=float(rng.uniform(0.15, 0.35)),
             thermal_drift_c_per_min=float(rng.uniform(0.01, 0.08)),
             pupil_baseline_mm=float(rng.uniform(3.6, 5.0)),
-            pupil_dilation_mm=float(rng.uniform(0.15, 0.7)),
+            pupil_dilation_mm=float(rng.uniform(0.08, 0.22)),
         )
 
 
@@ -224,14 +225,39 @@ class VirtualSubject:
             sigma_skull=cfg.sigma_skull,
         )
         self.head = head
-        self.eeg_names, self.eeg_gain = head.eeg_leadfield_matrix()  # V/(A*m)
+        # per-subject anatomical variability: jitter source positions and
+        # orientations (inter-subject transfer becomes realistic)
+        rng_s = np.random.default_rng(cfg.seed + 1000)
+        self.sources = {}
+        for s in CORTICAL_SOURCES.values():
+            pos = np.asarray(s.pos) + rng_s.uniform(-0.006, 0.006, 3)
+            ori = np.asarray(s.ori) + rng_s.uniform(-0.2, 0.2, 3)
+            ori = ori / np.linalg.norm(ori)
+            self.sources[s.name] = CorticalSource(s.name, tuple(pos), tuple(ori),
+                                                  s.band_hz, s.amplitude_nm, s.kind)
+        self.eeg_names, self.eeg_gain = self._leadfield_matrix()  # V/(A*m)
         tmr_pos, tmr_nrm = head.tmr_geometry()
         self.tmr_gain = {
-            s.name: head.mag_leadfield(s, tmr_pos, tmr_nrm)  # T/(A*m)
-            for s in CORTICAL_SOURCES.values()
+            name: head.mag_leadfield(s, tmr_pos, tmr_nrm)  # T/(A*m)
+            for name, s in self.sources.items()
         }
         # frontal-heavy blink topography (uV per unit blink)
         self.blink_topo = self._blink_topographies()
+
+    def _leadfield_matrix(self):
+        names = list(self.head.eeg_leadfield(self.sources["V1"]).keys())
+        gains = {name: np.array([self.head.eeg_leadfield(s)[n] for n in names])
+                 for name, s in self.sources.items()}
+        return names, gains
+
+    def _errp_topography(self) -> np.ndarray:
+        """ErrP/ERN is maximal at fronto-central sites (Fz/Cz)."""
+        from backend.physics.head_model import _electrode_set
+
+        elec = _electrode_set(self.head.electrode_r)
+        ref = np.array([0.02, 0.0, 0.075])  # between Fz and Cz
+        d = np.stack([np.linalg.norm(p - ref) for p in elec.values()])
+        return np.exp(-d / 0.06)  # (16,)
 
     def _blink_topographies(self) -> np.ndarray:
         """Blink artifact decays with distance from the frontal poles."""
@@ -243,7 +269,13 @@ class VirtualSubject:
         return np.exp(-d / 0.045)  # (16,)
 
     # -- trial generation ----------------------------------------------------
-    def trial(self, label: int, rng: np.random.Generator, command: str | None = None) -> TrialData:
+    def trial(
+        self,
+        label: int,
+        rng: np.random.Generator,
+        command: str | None = None,
+        errp: bool = False,
+    ) -> TrialData:
         t_fast = np.arange(int(TRIAL_S * FS_EEG)) / FS_EEG
         n_fast = t_fast.size
         cfg = self.cfg
@@ -252,15 +284,15 @@ class VirtualSubject:
         alpha_wave = cfg.alpha_nm * np.sin(2 * np.pi * 10.0 * t_fast + rng.uniform(0, 6))
         alpha_wave *= 1.0 + 0.4 * np.sin(2 * np.pi * 0.7 * t_fast + rng.uniform(0, 6))
         if label == 1:
-            # target: brief occipital alpha burst + P300 in V1/V4
-            alpha_wave = alpha_wave + cfg.alpha_nm * 1.5 * np.exp(
+            # target: subtle occipital alpha synchronization + weak P300
+            alpha_wave = alpha_wave + cfg.alpha_nm * 0.5 * np.exp(
                 -0.5 * ((t_fast - 0.6) / 0.35) ** 2
             ) * np.sin(2 * np.pi * 10.0 * t_fast)
-            p3 = cfg.p300_gain * 20.0 * _p300(t_fast, 0.05)  # nA*m
+            p3 = cfg.p300_gain * 12.0 * _p300(t_fast, 0.05)  # nA*m
         else:
             p3 = np.zeros_like(t_fast)
         mu_wave = cfg.mu_nm * np.sin(2 * np.pi * 10.0 * t_fast + rng.uniform(0, 6)) * (
-            1 - 0.5 * _p300(t_fast, 0.05)
+            1 - 0.15 * _p300(t_fast, 0.05)
         )
 
         # ---- EEG: leadfield x sources + artifacts ----
@@ -270,8 +302,18 @@ class VirtualSubject:
             + np.outer(self.eeg_gain[V4.name], p3 * 0.5) * 1e-9 * 1e6
             + np.outer(self.eeg_gain[MOTOR_MU.name], mu_wave) * 1e-9 * 1e6
         )  # uV
-        # per-electrode interface noise (1/f) and gain jitter
+        # ongoing cortical background: broadband 1/sqrt(f) activity
+        # (real EEG carries 10-25 uV of ongoing rhythms the classifier
+        # must survive — this is what makes single-trial detection hard)
         freqs = np.fft.rfftfreq(n_fast, d=1.0 / FS_EEG)
+        bg_asd = 2.2 * np.sqrt(8.0 / np.maximum(freqs, FS_EEG / n_fast))  # uV/rtHz
+        bg_asd[0] = 0.0
+        for i in range(eeg.shape[0]):
+            ph = rng.uniform(0, 2 * np.pi, freqs.size)
+            eeg[i] += np.fft.irfft(
+                bg_asd * np.sqrt(n_fast * FS_EEG / 2) * np.exp(1j * ph), n=n_fast
+            )
+        # per-electrode interface noise (1/f) and gain jitter
         for i in range(eeg.shape[0]):
             z = rng.standard_normal(n_fast)
             z -= z.mean()
@@ -291,10 +333,14 @@ class VirtualSubject:
         onsets = rng.uniform(0.0, TRIAL_S - 0.3, size=n_blinks)
         blinks = _blink(t_fast, onsets, FS_EEG) * rng.uniform(50, 150)
         eeg += np.outer(self.blink_topo, blinks)
+        # error-related potential on error feedback (fronto-central)
+        if errp:
+            errp_topo = self._errp_topography()
+            eeg += np.outer(errp_topo, 20.0 * _errp(t_fast, 0.15))
         # head-motion EEG artifact (electrode-gel shear) -> correlated with IMU
         motion = _motion_trace(t_fast, cfg, rng)
         eeg += np.outer(
-            1.5 * np.sqrt(np.array(cfg.impedance_kohm) / 50.0), np.gradient(motion) * FS_EEG
+            8.0 * np.sqrt(np.array(cfg.impedance_kohm) / 50.0), np.gradient(motion) * FS_EEG
         )
 
         # ---- magnetic envelope: signal + module noise + motion artifact ----
@@ -338,19 +384,29 @@ class VirtualSubject:
         semg = 6.0 * rng.standard_normal((4, n_semg))
         if command is not None:
             semg += _semg_burst(n_semg, FS_SEMG, rng)
+        elif label == 1 and rng.random() < 0.5:
+            # weak covert sub-vocalization on detected targets (subtle cue)
+            semg += 0.10 * _semg_burst(n_semg, FS_SEMG, rng)
+        elif rng.random() < 0.12:
+            # spontaneous bursts on non-target trials (false positives)
+            semg += 0.3 * _semg_burst(n_semg, FS_SEMG, rng)
 
         # ---- fNIRS (10 Hz): delayed hemodynamic response on target ----
         t_fn = np.arange(int(TRIAL_S * FS_FNIRS)) / FS_FNIRS
         hrf = _canonical_hrf(t_fn, cfg.fnirs_lag_s) if label == 1 else np.zeros_like(t_fn)
-        hbo = cfg.fnirs_hbo_uM * hrf + 0.02 * rng.standard_normal((2, t_fn.size))
-        hbr = -0.35 * cfg.fnirs_hbo_uM * hrf + 0.02 * rng.standard_normal((2, t_fn.size))
+        spont = 0.16 * np.sin(2 * np.pi * 0.1 * t_fn + rng.uniform(0, 6)) * (
+            1.0 + 0.3 * rng.standard_normal((2, 1)))
+        hbo = cfg.fnirs_hbo_uM * hrf + spont + 0.05 * rng.standard_normal((2, t_fn.size))
+        hbr = -0.35 * cfg.fnirs_hbo_uM * hrf - 0.6 * spont + 0.05 * rng.standard_normal(
+            (2, t_fn.size)
+        )
 
         # ---- IR thermal (5 Hz): slow drift + target-evoked rise ----
         t_th = np.arange(int(TRIAL_S * FS_THERMAL)) / FS_THERMAL
         thermal = cfg.thermal_drift_c_per_min * t_th / 60.0
         if label == 1:
-            thermal = thermal + 0.05 * np.exp(-0.5 * ((t_th - 1.5) / 0.8) ** 2)
-        thermal = thermal + 0.002 * rng.standard_normal(t_th.size)
+            thermal = thermal + 0.02 * np.exp(-0.5 * ((t_th - 1.5) / 0.8) ** 2)
+        thermal = thermal + 0.01 * rng.standard_normal(t_th.size)
         thermal = thermal[None, :]
 
         # ---- pupillometry (20 Hz): dilation on target ----

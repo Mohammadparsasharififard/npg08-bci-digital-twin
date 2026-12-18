@@ -238,9 +238,12 @@ class TestDomainRandomizer:
         rng = np.random.default_rng(1)
         tgt = [sub.trial(1, rng) for _ in range(10)]
         nt = [sub.trial(0, rng) for _ in range(10)]
-        # pupil dilation on target
-        assert np.mean([t.pupil_mm.std() for t in tgt]) > 2 * np.mean(
+        # pupil dilation on target (subtle single-trial cue by design)
+        assert np.mean([t.pupil_mm.std() for t in tgt]) > 1.3 * np.mean(
             [t.pupil_mm.std() for t in nt]
+        )
+        assert np.mean([t.pupil_mm.max() for t in tgt]) > np.mean(
+            [t.pupil_mm.max() for t in nt]
         )
         # fNIRS HbO response on target
         assert np.mean([t.fnirs_hbo_uM.max() for t in tgt]) > np.mean(

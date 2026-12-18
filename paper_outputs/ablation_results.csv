@@ -1,0 +1,4 @@
+condition,accuracy_pct,f1,evoked_snr_db,motion_artifact_reduction_db,calib_time_s,calib_acc_before_pct,calib_acc_after_pct,errp_raw_acc_pct,errp_closed_loop_acc_pct,errp_detected,errp_missed
+A_eeg_only,58.8,0.353,-15.59,0.0,0.12,60.0,60.0,64.0,78.0,12,5
+B_eeg_semg_fnirs_thermal,100.0,1.0,-15.59,0.0,0.21,100.0,95.0,100.0,100.0,0,0
+C_full_system,98.8,0.976,-15.59,5.38,0.25,100.0,100.0,100.0,100.0,0,0

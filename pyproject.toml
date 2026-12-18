@@ -37,6 +37,7 @@ ignore = [
     "SIM108",  # ternary rewrites can hurt scientific readability
     "B008",    # FastAPI dependency injection uses call defaults by design
     "N815",    # unit-suffixed scientific fields (sensor_noise_pT, fnirs_hbo_uM)
+    "N812",    # torch idiom: import torch.nn.functional as F
 ]
 
 [tool.ruff.lint.per-file-ignores]
