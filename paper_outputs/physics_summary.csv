@@ -1,0 +1,2 @@
+"experiment (all values measured, not assumed)",tmr_noise.asd_10hz_fT,tmr_noise.asd_20khz_fT,alpha_recovery.snr_500fT_db,alpha_recovery.snr_200ft_db,alpha_recovery.floor_fT_per_rthz,sqrt_n.snr_n1_db,sqrt_n.snr_n8_db,sqrt_n.gain_db,one_over_f_bypass.direct_snr_db,one_over_f_bypass.lockin_snr_db,one_over_f_bypass.improvement_db,barkhausen.barkhausen_power_unshaken_pT2,barkhausen.barkhausen_power_shaken_pT2,barkhausen.suppression_factor
+,33180.185,4980.736,11.59,0.844,148.013,4.54,10.826,6.286,-9.972,14.899,24.871,6057.797,60.578,100.0
