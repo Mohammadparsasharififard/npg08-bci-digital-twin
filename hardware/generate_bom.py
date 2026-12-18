@@ -56,9 +56,11 @@ BOM: list[tuple[str, str, str, int, float, float]] = [
     ("system", "SEMI-DRY-ELECTRODE", "non-magnetic semi-dry electrode",
      16, 4.50, 1.20),
     ("system", "ELECTRODE-RESERVOIR", "sterile saline reservoir per electrode", 16, 0.60, 0.15),
-    ("system", "ENCLOSURE-3DP", "3D-printed wearable enclosure (batch of 1)", 1, 45.00, 8.00),
+    ("system", "ENCLOSURE-3DP", "3D-printed wearable enclosure",
+     1, 45.00, 8.00),
     ("system", "BATTERY-104040", "Li-po battery 2000 mAh 3.7 V", 1, 8.50, 4.00),
-    ("system", "ASSEMBLY-PROTO", "assembly labor, stencil, rework (prototype)", 1, 90.00, 12.00),
+    ("system", "ASSEMBLY-PROTO", "assembly labor, stencil, rework (proto)",
+     1, 90.00, 12.00),
 ]
 
 PROTOTYPE_BUDGET_USD = 700.0
@@ -85,10 +87,10 @@ def main() -> tuple[float, float]:
                          "", f"{PRODUCTION_BUDGET_USD:.2f}"])
         writer.writerow(["HEADROOM", "", "", "", "", f"{PROTOTYPE_BUDGET_USD - proto_total:.2f}",
                          "", f"{PRODUCTION_BUDGET_USD - prod_total:.2f}"])
-    print(f"prototype total: ${proto_total:.2f} "
-          f"(budget ${PROTOTYPE_BUDGET_USD:.0f}, headroom ${PROTOTYPE_BUDGET_USD - proto_total:.2f})")
-    print(f"production 1k total: ${prod_total:.2f} "
-          f"(budget ${PRODUCTION_BUDGET_USD:.0f}, headroom ${PRODUCTION_BUDGET_USD - prod_total:.2f})")
+    print(f"prototype total: ${proto_total:.2f} (budget ${PROTOTYPE_BUDGET_USD:.0f}, "
+          f"headroom ${PROTOTYPE_BUDGET_USD - proto_total:.2f})")
+    print(f"production 1k total: ${prod_total:.2f} (budget ${PRODUCTION_BUDGET_USD:.0f}, "
+          f"headroom ${PRODUCTION_BUDGET_USD - prod_total:.2f})")
     print(f"saved: {OUT}")
     return proto_total, prod_total
 

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NPG-08 // Virtual Lab</title>
+<style>
+  :root { --bg:#0d1117; --panel:#161b22; --border:#30363d; --amber:#e5a00d;
+          --text:#e6edf3; --dim:#8b949e; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--bg); color: var(--text);
+         font: 14px/1.45 ui-monospace, Menlo, Consolas, monospace; }
+  header { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline;
+           padding: 14px 20px; border-bottom: 1px solid var(--border); }
+  header h1 { font-size: 16px; letter-spacing: .08em; }
+  header h1 b { color: var(--amber); }
+  #status { margin-left: auto; font-size: 12px; color: var(--dim); }
+  #status.on { color: #3fb950; }
+  main { display: grid; grid-template-columns: 300px 1fr; gap: 14px;
+         padding: 14px 20px; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  section { background: var(--panel); border: 1px solid var(--border);
+            border-radius: 8px; padding: 14px; }
+  h2 { font-size: 12px; color: var(--dim); letter-spacing: .12em;
+       text-transform: uppercase; margin-bottom: 10px; }
+  .ctl { margin: 10px 0; }
+  .ctl label { display: flex; justify-content: space-between; font-size: 12px;
+               color: var(--dim); margin-bottom: 4px; }
+  .ctl label output { color: var(--amber); }
+  input[type=range] { width: 100%; accent-color: var(--amber); }
+  .toggles { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
+  @media (max-width: 480px) { .toggles { grid-template-columns: 1fr; } }
+  .tg { display: flex; align-items: center; gap: 6px; font-size: 12px; }
+  .tg input { accent-color: var(--amber); }
+  button { width: 100%; margin-top: 14px; padding: 10px; border-radius: 6px;
+           border: 1px solid var(--amber); background: var(--amber); color: #000;
+           font: bold 13px ui-monospace, monospace; cursor: pointer; }
+  button:disabled { opacity: .5; cursor: wait; }
+  .charts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  @media (max-width: 1250px) { .charts { grid-template-columns: 1fr; } }
+  .chart { background: var(--panel); border: 1px solid var(--border);
+           border-radius: 8px; padding: 10px; min-width: 0; }
+  .chart h3 { font-size: 11px; color: var(--dim); margin-bottom: 6px; }
+  canvas { width: 100%; height: 130px; display: block; }
+  .metrics { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .metric { flex: 1 1 140px; background: var(--panel); border: 1px solid var(--border);
+            border-radius: 8px; padding: 10px; text-align: center; min-width: 0; }
+  .metric .v { font-size: 20px; color: var(--amber); }
+  .metric .k { font-size: 10px; color: var(--dim); }
+  #cal-results { margin-top: 10px; font-size: 12px; color: var(--dim);
+                 white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>NPG-08 <b>// VIRTUAL LAB</b> — multimodal BCI digital twin</h1>
+  <span id="status">connecting…</span>
+</header>
+<main>
+  <aside>
+    <section>
+      <h2>Environment</h2>
+      <div class="ctl"><label>mains noise <output id="o-mains">5.0 µV</output></label>
+        <input id="s-mains" type="range" min="0" max="12" step="0.5" value="5"></div>
+      <div class="ctl"><label>head motion <output id="o-motion">0.15°</output></label>
+        <input id="s-motion" type="range" min="0" max="0.6" step="0.05" value="0.15"></div>
+      <div class="ctl"><label>skull thickness <output id="o-skull">1.00×</output></label>
+        <input id="s-skull" type="range" min="0.85" max="1.2" step="0.05" value="1"></div>
+      <div class="ctl"><label>TMR noise floor <output id="o-tmr">5.0 pT</output></label>
+        <input id="s-tmr" type="range" min="2" max="10" step="0.5" value="5"></div>
+    </section>
+    <section>
+      <h2>Modalities</h2>
+      <div class="toggles" id="toggles"></div>
+      <button id="btn-cal">RUN 5-SECOND CALIBRATION &amp; ErrP TEST</button>
+      <div id="cal-results"></div>
+    </section>
+  </aside>
+  <div>
+    <div class="charts">
+      <div class="chart"><h3>EEG Oz (µV)</h3><canvas id="c-eeg"></canvas></div>
+      <div class="chart"><h3>Magnetic envelope ch5 (fT) + α recovery</h3><canvas id="c-mag"></canvas></div>
+      <div class="chart"><h3>Pupil (mm)</h3><canvas id="c-pupil"></canvas></div>
+      <div class="chart"><h3>fNIRS HbO (µM)</h3><canvas id="c-fnirs"></canvas></div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><div class="v" id="m-label">—</div><div class="k">trial label</div></div>
+      <div class="metric"><div class="v" id="m-snr">—</div><div class="k">mag α SNR (dB)</div></div>
+      <div class="metric"><div class="v" id="m-floor">—</div><div class="k">module floor (fT/√Hz)</div></div>
+      <div class="metric"><div class="v" id="m-trials">0</div><div class="k">trials streamed</div></div>
+    </div>
+  </div>
+</main>
+<script>
+"use strict";
+const MODS = ["eeg","semg","fnirs","thermal","mag","imu","pupil"];
+const cfg = { mains_uv:5, motion_deg:0.15, skull_scale:1, tmr_floor_pT:5,
+              modalities: Object.fromEntries(MODS.map(m=>[m,true])) };
+let trialCount = 0;
+
+// -- controls ---------------------------------------------------------------
+const bind = (id, out, key, fmt) => {
+  const el = document.getElementById(id);
+  el.addEventListener("input", () => {
+    cfg[key] = parseFloat(el.value);
+    document.getElementById(out).textContent = fmt(cfg[key]);
+    send({ type:"config", config: cfg });
+  });
+};
+bind("s-mains","o-mains","mains_uv", v=>v.toFixed(1)+" µV");
+bind("s-motion","o-motion","motion_deg", v=>v.toFixed(2)+"°");
+bind("s-skull","o-skull","skull_scale", v=>v.toFixed(2)+"×");
+bind("s-tmr","o-tmr","tmr_floor_pT", v=>v.toFixed(1)+" pT");
+
+const tgDiv = document.getElementById("toggles");
+for (const m of MODS) {
+  const wrap = document.createElement("label");
+  wrap.className = "tg";
+  wrap.innerHTML = `<input type="checkbox" checked> ${m.toUpperCase()}`;
+  wrap.querySelector("input").addEventListener("change", (e) => {
+    cfg.modalities[m] = e.target.checked;
+    send({ type:"config", config: cfg });
+  });
+  tgDiv.appendChild(wrap);
+}
+
+// -- websocket --------------------------------------------------------------
+let ws = null;
+function connect() {
+  ws = new WebSocket(`ws://${location.host}/ws/stream`);
+  ws.onopen = () => { document.getElementById("status").textContent = "live";
+                      document.getElementById("status").className = "on"; };
+  ws.onclose = () => { document.getElementById("status").textContent = "reconnecting…";
+                       document.getElementById("status").className = "";
+                       setTimeout(connect, 2000); };
+  ws.onmessage = (ev) => { const d = JSON.parse(ev.data); if (d.type === "trial") onTrial(d); };
+}
+function send(obj) { if (ws && ws.readyState === 1) ws.send(JSON.stringify(obj)); }
+connect();
+
+// -- plotting ----------------------------------------------------------------
+function draw(canvasId, t, y, color) {
+  const cv = document.getElementById(canvasId);
+  const ctx = cv.getContext("2d");
+  const W = cv.width = cv.clientWidth * 2, H = cv.height = 260;
+  ctx.clearRect(0,0,W,H);
+  if (!y || y.length < 2) return;
+  const lo = Math.min(...y), hi = Math.max(...y), span = (hi-lo) || 1;
+  ctx.strokeStyle = "#30363d"; ctx.beginPath();
+  ctx.moveTo(0, H/2); ctx.lineTo(W, H/2); ctx.stroke();
+  ctx.strokeStyle = color; ctx.lineWidth = 2.5; ctx.beginPath();
+  y.forEach((v, i) => {
+    const x = (t[i]-t[0])/(t[t.length-1]-t[0]) * W;
+    const yy = H - ((v-lo)/span) * (H-20) - 10;
+    i ? ctx.lineTo(x, yy) : ctx.moveTo(x, yy);
+  });
+  ctx.stroke();
+}
+function onTrial(d) {
+  trialCount++;
+  draw("c-eeg", d.t, d.eeg_oz, "#e5a00d");
+  draw("c-mag", d.t, d.mag, "#58a6ff");
+  draw("c-pupil", d.t.slice(0, d.pupil.length), d.pupil, "#3fb950");
+  draw("c-fnirs", d.t.slice(0, d.fnirs.length), d.fnirs, "#f778ba");
+  document.getElementById("m-label").textContent = d.label ? "TARGET" : "non-target";
+  document.getElementById("m-snr").textContent = d.mag_snr_db.toFixed(1);
+  document.getElementById("m-floor").textContent = d.mag_floor_ft.toFixed(0);
+  document.getElementById("m-trials").textContent = trialCount;
+}
+
+// -- calibration button -------------------------------------------------------
+document.getElementById("btn-cal").addEventListener("click", async (e) => {
+  const btn = e.target; btn.disabled = true;
+  document.getElementById("cal-results").textContent = "running 5-second calibration + ErrP test…";
+  try {
+    const resp = await fetch("/api/run_calibration", { method: "POST" });
+    const r = await resp.json();
+    document.getElementById("cal-results").textContent =
+      `calibration: ${r.calibration_trials} trials in ${r.calibration_wall_time_s}s\n` +
+      `accuracy: ${r.accuracy_before_pct}% -> ${r.accuracy_after_pct}% after 5-s transfer\n` +
+      `ErrP detector: hits ${(r.errp_detection_rate*100).toFixed(0)}% / ` +
+      `false alarms ${(r.errp_false_alarm_rate*100).toFixed(0)}%`;
+  } catch (err) {
+    document.getElementById("cal-results").textContent = "calibration failed: " + err;
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>
