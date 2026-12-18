@@ -1,0 +1,21 @@
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD9_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD10_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD8_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+ERROR: No footprint for R/U1 added at /home/z/my-project/npg08/<stdin>:3.
+ERROR: No footprint for C/U2 added at /home/z/my-project/npg08/<stdin>:5.
+WARNING: Missing tag on R instantiated at /home/z/my-project/npg08/<stdin>:3.
+WARNING: Random tag z2P55eAsux generated for R.
+WARNING: Missing tag on C instantiated at /home/z/my-project/npg08/<stdin>:5.
+WARNING: Random tag otHXC3mqgo generated for C.
+WARNING: Missing tag on  instantiated at /home/z/my-project/npg08/<frozen importlib._bootstrap>:488.
+INFO: 10 warnings found while generating netlist.
+INFO: 2 errors found while generating netlist.
+

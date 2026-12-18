@@ -1,0 +1,3 @@
+NPG-08 main board — ERC report
+SKiDL ERC: PASS
+custom rules: 0 issue(s)

@@ -1,0 +1,1837 @@
+(export 
+  (version "D")
+  (design
+    (source "main_board.py")
+    (date "12/18/2026 01:50 PM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../main_board.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "C1")
+      (value "1u")
+      (description "chip capacitor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip capacitor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "DE3QrtKUWF")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1u"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "0c90e46f-9be4-545d-9a11-ce6bc1663592"))
+    (comp
+      (ref "C2")
+      (value "1u")
+      (description "chip capacitor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip capacitor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "CSRG1ng2nM")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1u"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "973c0f29-9b80-5818-a172-4ca337abfbc0"))
+    (comp
+      (ref "C3")
+      (value "10n")
+      (description "chip capacitor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip capacitor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "_O2PBZdxD2")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "10n"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "0879f9b1-ea54-5df0-81d6-7c39c2dcb967"))
+    (comp
+      (ref "J2")
+      (value "ELECTRODE-HARNESS-20P")
+      (description "20-pin connector")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "20-pin connector")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "VkGgJhDBZC")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ELECTRODE-HARNESS-20P"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "8ab8a1a9-615d-5b64-88a1-a5e72736e1f4"))
+    (comp
+      (ref "J3")
+      (value "MAG-AFE-B2B-15P")
+      (description "15-pin connector")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "15-pin connector")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "uhcHt6k6lJ")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MAG-AFE-B2B-15P"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "effb5764-3301-5399-8d5e-b623290aa87f"))
+    (comp
+      (ref "J4")
+      (value "PROG-6P")
+      (description "6-pin connector")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "6-pin connector")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "B3kJOTrtmx")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "PROG-6P"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b16fb718-b355-59ab-8496-ed455c00cb5d"))
+    (comp
+      (ref "R1")
+      (value "5.1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "0BZLNPQG86")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "5.1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "2d9310bc-5035-5728-a635-5eb1c5254c8f"))
+    (comp
+      (ref "R2")
+      (value "5.1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7KPiTTNiZ3")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "5.1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "09b806fe-1c86-5837-8889-6f28d203fa9f"))
+    (comp
+      (ref "R3")
+      (value "2k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Dn1bZe7KrL")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "2k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "124f9281-e1fe-5826-a788-dffa4addeb3c"))
+    (comp
+      (ref "R6")
+      (value "4.7k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "I63T0mWW9N")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "4.7k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e3af6570-0575-52ab-930d-32a047b8f6b2"))
+    (comp
+      (ref "R7")
+      (value "4.7k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Qrqsdwqi3W")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "4.7k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "52f29c7e-4a7b-58f7-ab63-db6cca12e95c"))
+    (comp
+      (ref "R8")
+      (value "1M")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BkkXEk5QT3")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1M"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "01312d95-e965-55d6-b4da-e5d08371d23b"))
+    (comp
+      (ref "U1")
+      (value "USB4105-GF-A")
+      (description "USB-C 2.0 receptacle")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "USB-C 2.0 receptacle")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Z7O1PkMOYj")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "USB4105-GF-A"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b075bb15-bf2e-5019-9db3-a027ed658681"))
+    (comp
+      (ref "U11")
+      (value "B0505S-1WR3")
+      (description "isolated 1 W DC/DC 5V->5V")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "isolated 1 W DC/DC 5V->5V")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "7vQXuIsPMC")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "B0505S-1WR3"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "47ca453e-62bc-5fbb-ba34-7dd3c18940af"))
+    (comp
+      (ref "U12")
+      (value "ESP32-S3-WROOM-1-N8R8")
+      (description "MCU module")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "MCU module")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "IKkZgGlSbM")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ESP32-S3-WROOM-1-N8R8"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ee1c2a97-beb8-5a9e-9adb-5d9fb81f18c6"))
+    (comp
+      (ref "U13")
+      (value "ASTX-H10.000MHZ-T")
+      (description "10 MHz TCXO")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "10 MHz TCXO")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Pjftm2IbVx")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ASTX-H10.000MHZ-T"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "033542ae-ed4c-5526-8a25-8c9193ba4aa0"))
+    (comp
+      (ref "U15")
+      (value "ADS1299IPAG")
+      (description "8-ch 24-bit low-noise EEG AFE")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "8-ch 24-bit low-noise EEG AFE")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "bUzkMbe0sU")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ADS1299IPAG"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c38e86f5-7958-503c-b016-0876fd06d9d8"))
+    (comp
+      (ref "U23")
+      (value "ICM-20948")
+      (description "9-axis IMU")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "9-axis IMU")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "31HoyysULf")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ICM-20948"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "6a748fc4-e5a9-5c40-9a80-582b5e5bde17"))
+    (comp
+      (ref "U24")
+      (value "MAX30102ETI+")
+      (description "fNIRS optical front-end")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "fNIRS optical front-end")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "UiCcCEVvRn")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MAX30102ETI+"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "7cad1f6e-68c8-59f4-b5cb-13c890bfeb0a"))
+    (comp
+      (ref "U25")
+      (value "MLX90614ESF-DCI")
+      (description "IR thermal sensor, I2C")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "IR thermal sensor, I2C")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "gZ6WTNbKQk")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MLX90614ESF-DCI"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "89e59df5-cdd5-5e8e-af71-ec162d6220ff"))
+    (comp
+      (ref "U4")
+      (value "MCP73831T-2ACI_OT")
+      (description "Li-ion charger 500 mA")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "Li-ion charger 500 mA")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "4c5phftrN7")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MCP73831T-2ACI_OT"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f1017f5a-510d-5ef0-830d-81118feb45c5"))
+    (comp
+      (ref "U5")
+      (value "ADUM1402ARWZ")
+      (description "quad digital isolator (3 fwd + 1 rev)")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "quad digital isolator (3 fwd + 1 rev)")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "6cP0xXzyRF")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ADUM1402ARWZ"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "842ee5c6-28b6-5525-9607-04745cbea8c3"))
+    (comp
+      (ref "U6")
+      (value "ADUM1402ARWZ")
+      (description "quad digital isolator (3 fwd + 1 rev)")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "quad digital isolator (3 fwd + 1 rev)")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "fDod0io2HP")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "ADUM1402ARWZ"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "fa7f8581-6093-58d8-a887-50f8f710e185"))
+    (comp
+      (ref "U7")
+      (value "TPS22965DSGR")
+      (description "load switch")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "load switch")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "S3h4b1nQjk")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TPS22965DSGR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "6af225f4-8533-5a07-9ccb-f9703b6ed2e1"))
+    (comp
+      (ref "U8")
+      (value "TPS7A2033PDBVR")
+      (description "200 mA low-noise 3.3 V LDO")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "200 mA low-noise 3.3 V LDO")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "5vnF6dEWfN")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TPS7A2033PDBVR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "a448330c-3592-5c04-9a7c-e55671d4dd04")))
+  (nets
+    (net
+      (code 1)
+      (name "+3V3")
+      (class "Default")
+      (node
+        (ref "C2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U12")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "12")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "3")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U24")
+        (pin "10")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U25")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U8")
+        (pin "5")
+        (pintype "POWER-OUT")))
+    (net
+      (code 2)
+      (name "+5V")
+      (class "Default")
+      (node
+        (ref "C1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J3")
+        (pin "12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U11")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "4")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "U8")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U8")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 3)
+      (name "ACLK")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "36")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 4)
+      (name "AVDD")
+      (class "Default")
+      (node
+        (ref "U11")
+        (pin "3")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "U13")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U13")
+        (pin "4")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "14")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "48")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "63")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "64")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "14")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "8")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "14")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "8")
+        (pintype "POWER-IN")))
+    (net
+      (code 5)
+      (name "AVSS")
+      (class "Default")
+      (node
+        (ref "C3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J2")
+        (pin "20")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U11")
+        (pin "4")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "U13")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "12")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "13")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "15")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "28")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "34")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "37")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "47")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U15")
+        (pin "53")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "54")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "55")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "56")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "57")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "58")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "59")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "60")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "61")
+        (pintype "INPUT"))
+      (node
+        (ref "U15")
+        (pin "62")
+        (pintype "INPUT"))
+      (node
+        (ref "U5")
+        (pin "13")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "15")
+        (pintype "INPUT"))
+      (node
+        (ref "U5")
+        (pin "7")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "13")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "15")
+        (pintype "INPUT"))
+      (node
+        (ref "U6")
+        (pin "7")
+        (pintype "POWER-IN")))
+    (net
+      (code 6)
+      (name "BIAS_INV")
+      (class "Default")
+      (node
+        (ref "R8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "27")
+        (pintype "INPUT")))
+    (net
+      (code 7)
+      (name "BIAS_OUT")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "18")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "26")
+        (pintype "OUTPUT")))
+    (net
+      (code 8)
+      (name "BOOT")
+      (class "Default")
+      (node
+        (ref "J4")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 9)
+      (name "CLK_10M_ISO")
+      (class "Default")
+      (node
+        (ref "C3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J3")
+        (pin "14")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U13")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U15")
+        (pin "38")
+        (pintype "INPUT")))
+    (net
+      (code 10)
+      (name "EEG_DRDY")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "23")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U6")
+        (pin "9")
+        (pintype "OUTPUT")))
+    (net
+      (code 11)
+      (name "EEG_PWDN")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "25")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U6")
+        (pin "5")
+        (pintype "INPUT")))
+    (net
+      (code 12)
+      (name "EEG_RESET")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "24")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U6")
+        (pin "11")
+        (pintype "INPUT")))
+    (net
+      (code 13)
+      (name "EEG_START")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "18")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U6")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 14)
+      (name "ELEC_IN1N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "4")
+        (pintype "INPUT")))
+    (net
+      (code 15)
+      (name "ELEC_IN1P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 16)
+      (name "ELEC_IN2N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "6")
+        (pintype "INPUT")))
+    (net
+      (code 17)
+      (name "ELEC_IN2P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "5")
+        (pintype "INPUT")))
+    (net
+      (code 18)
+      (name "ELEC_IN3N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "8")
+        (pintype "INPUT")))
+    (net
+      (code 19)
+      (name "ELEC_IN3P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "5")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "7")
+        (pintype "INPUT")))
+    (net
+      (code 20)
+      (name "ELEC_IN4N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "8")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "10")
+        (pintype "INPUT")))
+    (net
+      (code 21)
+      (name "ELEC_IN4P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "7")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "9")
+        (pintype "INPUT")))
+    (net
+      (code 22)
+      (name "ELEC_IN5N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "17")
+        (pintype "INPUT")))
+    (net
+      (code 23)
+      (name "ELEC_IN5P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "16")
+        (pintype "INPUT")))
+    (net
+      (code 24)
+      (name "ELEC_IN6N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "19")
+        (pintype "INPUT")))
+    (net
+      (code 25)
+      (name "ELEC_IN6P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "11")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "18")
+        (pintype "INPUT")))
+    (net
+      (code 26)
+      (name "ELEC_IN7N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "14")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "21")
+        (pintype "INPUT")))
+    (net
+      (code 27)
+      (name "ELEC_IN7P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "13")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "20")
+        (pintype "INPUT")))
+    (net
+      (code 28)
+      (name "ELEC_IN8N")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "16")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "23")
+        (pintype "INPUT")))
+    (net
+      (code 29)
+      (name "ELEC_IN8P")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "15")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U15")
+        (pin "22")
+        (pintype "INPUT")))
+    (net
+      (code 30)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "C1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J3")
+        (pin "13")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J4")
+        (pin "6")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U1")
+        (pin "10")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U11")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U12")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U12")
+        (pin "54")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U12")
+        (pin "55")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "15")
+        (pintype "INPUT"))
+      (node
+        (ref "U23")
+        (pin "17")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "18")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "19")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "20")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U23")
+        (pin "6")
+        (pintype "INPUT"))
+      (node
+        (ref "U24")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U24")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U24")
+        (pin "6")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U24")
+        (pin "7")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U25")
+        (pin "3")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U4")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U8")
+        (pin "2")
+        (pintype "POWER-IN")))
+    (net
+      (code 31)
+      (name "I2C_SCL")
+      (class "Default")
+      (node
+        (ref "R6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U12")
+        (pin "12")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U23")
+        (pin "4")
+        (pintype "INPUT"))
+      (node
+        (ref "U24")
+        (pin "2")
+        (pintype "INPUT"))
+      (node
+        (ref "U25")
+        (pin "1")
+        (pintype "INPUT")))
+    (net
+      (code 32)
+      (name "I2C_SDA")
+      (class "Default")
+      (node
+        (ref "R7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U12")
+        (pin "11")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U23")
+        (pin "5")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U24")
+        (pin "3")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U25")
+        (pin "2")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 33)
+      (name "IMU_INT")
+      (class "Default")
+      (node
+        (ref "U23")
+        (pin "9")
+        (pintype "OUTPUT")))
+    (net
+      (code 34)
+      (name "LOCKIN_20K_REF")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "10")
+        (pintype "PASSIVE")))
+    (net
+      (code 35)
+      (name "LOFF_DRV")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "30")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 36)
+      (name "LOFF_STAT")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "29")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 37)
+      (name "N$1")
+      (class "Default")
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 38)
+      (name "N$10")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "41")
+        (pintype "INPUT"))
+      (node
+        (ref "U6")
+        (pin "10")
+        (pintype "OUTPUT")))
+    (net
+      (code 39)
+      (name "N$11")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "45")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U6")
+        (pin "6")
+        (pintype "INPUT")))
+    (net
+      (code 40)
+      (name "N$12")
+      (class "Default")
+      (node
+        (ref "J4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U12")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 41)
+      (name "N$13")
+      (class "Default")
+      (node
+        (ref "J4")
+        (pin "3")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U12")
+        (pin "16")
+        (pintype "OUTPUT")))
+    (net
+      (code 42)
+      (name "N$14")
+      (class "Default")
+      (node
+        (ref "J4")
+        (pin "4")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U12")
+        (pin "17")
+        (pintype "INPUT")))
+    (net
+      (code 43)
+      (name "N$2")
+      (class "Default")
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 44)
+      (name "N$3")
+      (class "Default")
+      (node
+        (ref "R3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 45)
+      (name "N$4")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "44")
+        (pintype "INPUT"))
+      (node
+        (ref "U5")
+        (pin "12")
+        (pintype "OUTPUT")))
+    (net
+      (code 46)
+      (name "N$5")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "42")
+        (pintype "INPUT"))
+      (node
+        (ref "U5")
+        (pin "4")
+        (pintype "OUTPUT")))
+    (net
+      (code 47)
+      (name "N$6")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "46")
+        (pintype "INPUT"))
+      (node
+        (ref "U5")
+        (pin "10")
+        (pintype "OUTPUT")))
+    (net
+      (code 48)
+      (name "N$7")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "43")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U5")
+        (pin "6")
+        (pintype "INPUT")))
+    (net
+      (code 49)
+      (name "N$8")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "39")
+        (pintype "INPUT"))
+      (node
+        (ref "U6")
+        (pin "12")
+        (pintype "OUTPUT")))
+    (net
+      (code 50)
+      (name "N$9")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "40")
+        (pintype "INPUT"))
+      (node
+        (ref "U6")
+        (pin "4")
+        (pintype "OUTPUT")))
+    (net
+      (code 51)
+      (name "NC_AUX_CL")
+      (class "Default")
+      (node
+        (ref "U23")
+        (pin "7")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 52)
+      (name "NC_AUX_DA")
+      (class "Default")
+      (node
+        (ref "U23")
+        (pin "8")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 53)
+      (name "NC_GPIO3")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "31")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 54)
+      (name "NC_GPIO4")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "32")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 55)
+      (name "PIEZO_10K_REF")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "9")
+        (pintype "PASSIVE")))
+    (net
+      (code 56)
+      (name "REFOUT")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "35")
+        (pintype "OUTPUT")))
+    (net
+      (code 57)
+      (name "SHAKE_DRV")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "11")
+        (pintype "PASSIVE")))
+    (net
+      (code 58)
+      (name "SHAKE_PWM")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "15")
+        (pintype "PASSIVE")))
+    (net
+      (code 59)
+      (name "SHAKE_PWM1")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "10")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 60)
+      (name "SPI_EEG_CS")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "19")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U5")
+        (pin "5")
+        (pintype "INPUT")))
+    (net
+      (code 61)
+      (name "SPI_MISO")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "22")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U5")
+        (pin "9")
+        (pintype "OUTPUT")))
+    (net
+      (code 62)
+      (name "SPI_MOSI")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "20")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U5")
+        (pin "11")
+        (pintype "INPUT")))
+    (net
+      (code 63)
+      (name "SPI_SCLK")
+      (class "Default")
+      (node
+        (ref "U12")
+        (pin "21")
+        (pintype "BIDIRECTIONAL"))
+      (node
+        (ref "U5")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 64)
+      (name "SRB1")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "24")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 65)
+      (name "SRB1_1")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "17")
+        (pintype "PASSIVE")))
+    (net
+      (code 66)
+      (name "SRB2")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "25")
+        (pintype "BIDIRECTIONAL")))
+    (net
+      (code 67)
+      (name "SRB2_1")
+      (class "Default")
+      (node
+        (ref "J2")
+        (pin "19")
+        (pintype "PASSIVE")))
+    (net
+      (code 68)
+      (name "TMR_CH1")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 69)
+      (name "TMR_CH2")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 70)
+      (name "TMR_CH3")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 71)
+      (name "TMR_CH4")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 72)
+      (name "TMR_CH5")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 73)
+      (name "TMR_CH6")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 74)
+      (name "TMR_CH7")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 75)
+      (name "TMR_CH8")
+      (class "Default")
+      (node
+        (ref "J3")
+        (pin "8")
+        (pintype "PASSIVE")))
+    (net
+      (code 76)
+      (name "VBAT")
+      (class "Default")
+      (node
+        (ref "U4")
+        (pin "5")
+        (pintype "POWER-OUT")))
+    (net
+      (code 77)
+      (name "VBUS")
+      (class "Default")
+      (node
+        (ref "U1")
+        (pin "3")
+        (pintype "POWER-OUT"))
+      (node
+        (ref "U4")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "3")
+        (pintype "INPUT"))
+      (node
+        (ref "U7")
+        (pin "6")
+        (pintype "POWER-IN")))
+    (net
+      (code 78)
+      (name "VCAP1")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "51")
+        (pintype "PASSIVE")))
+    (net
+      (code 79)
+      (name "VCAP2")
+      (class "Default")
+      (node
+        (ref "U15")
+        (pin "52")
+        (pintype "PASSIVE")))))

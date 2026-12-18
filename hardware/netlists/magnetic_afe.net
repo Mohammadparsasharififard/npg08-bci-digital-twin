@@ -1,0 +1,1777 @@
+(export 
+  (version "D")
+  (design
+    (source "magnetic_afe.py")
+    (date "12/18/2026 01:50 PM")
+    (tool "SKiDL (3.0.0)")
+    (sheet
+      (number 1)
+      (name "/")
+      (tstamps "/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "../magnetic_afe.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value "")))))
+  (components
+    (comp
+      (ref "C10")
+      (value "1u")
+      (description "chip capacitor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip capacitor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "eZA0tfVhRs")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1u"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "8b101b87-b30f-54a8-a0ff-b4c0b79335fc"))
+    (comp
+      (ref "C9")
+      (value "1u")
+      (description "chip capacitor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip capacitor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "cAaFHndkru")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1u"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4daf6cbf-2fc1-57da-b553-608ccacaef5e"))
+    (comp
+      (ref "J5")
+      (value "MAIN-B2B-15P")
+      (description "15-pin connector")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "15-pin connector")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "jIbvacu596")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "MAIN-B2B-15P"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "bf3c8ac3-ff6b-569b-b8d6-43d7b4a95a46"))
+    (comp
+      (ref "L_SHAKE")
+      (value "SHAKE-COIL")
+      (description "orthogonal magnetic shaking coil")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "orthogonal magnetic shaking coil")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Z6DIcZA_Nz")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "SHAKE-COIL"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "27df5921-ce31-5527-afd4-1bbc7bc7b3dd"))
+    (comp
+      (ref "PZ1")
+      (value "PZT-5A-STACK")
+      (description "stacked piezo actuator")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "stacked piezo actuator")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "jv3DnFUEL4")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "PZT-5A-STACK"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "da2b8d0d-1686-5cb0-8176-3577610f7a47"))
+    (comp
+      (ref "PZ2")
+      (value "PZT-5A-STACK")
+      (description "stacked piezo actuator")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "stacked piezo actuator")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "YW36MgOPLB")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "PZT-5A-STACK"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c2f8f1bb-049d-5afe-8d74-f9c4892f0616"))
+    (comp
+      (ref "R1")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "WiTOF0o2MC")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "3e682924-1a2f-5f2a-ad39-75a8fb17c311"))
+    (comp
+      (ref "R2")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "oUUxyKD17A")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "e390bc15-390c-5a65-ac9a-8000a4b20ebe"))
+    (comp
+      (ref "R3")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "86TaoFeUHi")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "52dd867e-2130-57ed-b24e-8357486b47dd"))
+    (comp
+      (ref "R4")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "GWvL4D7C1U")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "09c7e1ba-74d2-5efa-af12-3a1c2d8d501f"))
+    (comp
+      (ref "R5")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "U8yCvWcB19")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "26a89133-1c2d-5b5b-a9da-8d1cef6f0714"))
+    (comp
+      (ref "R6")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "8N9r0e0KH_")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c9752b84-21a4-54fb-836d-7689fccd2252"))
+    (comp
+      (ref "R7")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "fl_eWYDjGO")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "396c02ea-78f4-5454-a5c5-03707005ac53"))
+    (comp
+      (ref "R8")
+      (value "1k")
+      (description "chip resistor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "chip resistor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "TSFBxoYT7F")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "1k"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "935433f3-ee50-5147-b167-9d8b0c2339bd"))
+    (comp
+      (ref "T1")
+      (value "METGLAS-2714A")
+      (description "flux concentrator (2 pieces, gap-modulated)")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "flux concentrator (2 pieces, gap-modulated)")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "IpAjLU6bc9")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "METGLAS-2714A"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "551bc74d-d12f-5138-b101-71085ae72c60"))
+    (comp
+      (ref "T1_1")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "8WY69O3Mqa")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "628a54c4-9cc7-5052-a8e4-c2c1bb7121a0"))
+    (comp
+      (ref "T2")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "DAmD3Uzsk4")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "3c823345-d289-52fb-8c37-d8f055d2668a"))
+    (comp
+      (ref "T3")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "BEwMjrkNqf")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "68a8755d-9f6e-5e5a-8a7e-7c5163c892e7"))
+    (comp
+      (ref "T4")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "PBgKsUVnse")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "58776e93-d34d-5562-b1ac-397164a14a5b"))
+    (comp
+      (ref "T5")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "PPjm6qctYJ")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ee5fefda-f181-5824-af63-ebc4caba28f6"))
+    (comp
+      (ref "T6")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "uwpMKs5shM")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "c30fab2d-b722-549a-b873-da7eb8591747"))
+    (comp
+      (ref "T7")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "W4KEG3msHV")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "f5aaeb96-b38d-5408-98d6-944673d30f05"))
+    (comp
+      (ref "T8")
+      (value "TMR2901")
+      (description "TMR linear magnetic sensor")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "TMR linear magnetic sensor")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "Ik9zCuFImr")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "TMR2901"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "dc045bd7-8252-5c07-971b-533b32fac929"))
+    (comp
+      (ref "U1")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "W7bfmw4QNn")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "cc22b1cb-85e3-5e7a-aa87-7fd562af2cf6"))
+    (comp
+      (ref "U10")
+      (value "DRV2700RGPR")
+      (description "piezo driver, integrated 105 V boost")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "piezo driver, integrated 105 V boost")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "VlNYuksRM2")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "DRV2700RGPR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "73806a42-c959-54ef-a565-3dc063d188e3"))
+    (comp
+      (ref "U11")
+      (value "DRV8837CDSGR")
+      (description "low-voltage H-bridge")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "low-voltage H-bridge")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "5iKc0Ljx4l")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "DRV8837CDSGR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "9a03c9f7-9c1f-58c1-bfb3-61b14fbb6de3"))
+    (comp
+      (ref "U2")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ZHS3E1Ktsi")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "14d7f5a5-8c59-5a81-b0a3-0b4a482be26e"))
+    (comp
+      (ref "U3")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "hnDJFTbafE")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "62e693a1-cfd7-5872-9190-769783b0cfea"))
+    (comp
+      (ref "U4")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "6SG6Zx9ERF")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "d62579a7-4e6e-5337-989d-508a1e1cc1e6"))
+    (comp
+      (ref "U5")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "ttpPYd6sLj")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "ece9ef62-ca77-519d-864e-4b5c977504e0"))
+    (comp
+      (ref "U6")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "eB7znrjT7v")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "75a08597-87a8-56e3-bded-06d75cab8f61"))
+    (comp
+      (ref "U7")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "o6ZywIh2RD")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "13b55281-6008-5056-8047-834e4a42adf5"))
+    (comp
+      (ref "U8")
+      (value "INA333AIDGKR")
+      (description "precision in-amp")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "precision in-amp")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "h7DshzIywM")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "INA333AIDGKR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "b1ba08aa-04ab-5057-8660-bc5bd4863b27"))
+    (comp
+      (ref "U9")
+      (value "DRV2700RGPR")
+      (description "piezo driver, integrated 105 V boost")
+      (footprint "")
+      (fields
+        (field
+          (name "Description") "piezo driver, integrated 105 V boost")
+        (field
+          (name "Footprint"))
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "XormZumIKF")
+        (field
+          (name "SKiDL Line") "skidl_parts.py:27"))
+      (libsource
+        (lib "NO_LIB")
+        (part "DRV2700RGPR"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "44ff3b77-9554-5e63-b279-8b47ea8db245")))
+  (nets
+    (net
+      (code 1)
+      (name "+5V")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "12")
+        (pintype "PASSIVE"))
+      (node
+        (ref "T1_1")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T2")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T3")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T4")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T5")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T6")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T7")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T8")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U1")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U10")
+        (pin "1")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U11")
+        (pin "3")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U11")
+        (pin "7")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U11")
+        (pin "8")
+        (pintype "INPUT"))
+      (node
+        (ref "U2")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U3")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U4")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U8")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U9")
+        (pin "1")
+        (pintype "POWER-IN")))
+    (net
+      (code 2)
+      (name "AFE_CH1_OUT")
+      (class "Default")
+      (node
+        (ref "U1")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 3)
+      (name "AFE_CH1_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 4)
+      (name "AFE_CH2_OUT")
+      (class "Default")
+      (node
+        (ref "U2")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 5)
+      (name "AFE_CH2_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 6)
+      (name "AFE_CH3_OUT")
+      (class "Default")
+      (node
+        (ref "U3")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 7)
+      (name "AFE_CH3_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "3")
+        (pintype "PASSIVE")))
+    (net
+      (code 8)
+      (name "AFE_CH4_OUT")
+      (class "Default")
+      (node
+        (ref "U4")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 9)
+      (name "AFE_CH4_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "4")
+        (pintype "PASSIVE")))
+    (net
+      (code 10)
+      (name "AFE_CH5_OUT")
+      (class "Default")
+      (node
+        (ref "U5")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 11)
+      (name "AFE_CH5_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "5")
+        (pintype "PASSIVE")))
+    (net
+      (code 12)
+      (name "AFE_CH6_OUT")
+      (class "Default")
+      (node
+        (ref "U6")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 13)
+      (name "AFE_CH6_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 14)
+      (name "AFE_CH7_OUT")
+      (class "Default")
+      (node
+        (ref "U7")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 15)
+      (name "AFE_CH7_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 16)
+      (name "AFE_CH8_OUT")
+      (class "Default")
+      (node
+        (ref "U8")
+        (pin "8")
+        (pintype "OUTPUT")))
+    (net
+      (code 17)
+      (name "AFE_CH8_OUT1")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "8")
+        (pintype "PASSIVE")))
+    (net
+      (code 18)
+      (name "CLK_10M")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "14")
+        (pintype "PASSIVE")))
+    (net
+      (code 19)
+      (name "GND")
+      (class "Default")
+      (node
+        (ref "C10")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "C9")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "J5")
+        (pin "13")
+        (pintype "PASSIVE"))
+      (node
+        (ref "T1_1")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T2")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T3")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T4")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T5")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T6")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T7")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "T8")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U1")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U1")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U10")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U10")
+        (pin "9")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U11")
+        (pin "4")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U2")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U2")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U3")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U3")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U4")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U4")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U5")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U5")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U6")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U6")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U7")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U7")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U8")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "U8")
+        (pin "5")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U9")
+        (pin "2")
+        (pintype "POWER-IN"))
+      (node
+        (ref "U9")
+        (pin "9")
+        (pintype "POWER-IN")))
+    (net
+      (code 20)
+      (name "LOCKIN_20K_REF")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "10")
+        (pintype "PASSIVE")))
+    (net
+      (code 21)
+      (name "MEG_FLUX_IN")
+      (class "Default")
+      (node
+        (ref "T1")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 22)
+      (name "MEG_FLUX_OUT")
+      (class "Default")
+      (node
+        (ref "T1")
+        (pin "2")
+        (pintype "PASSIVE")))
+    (net
+      (code 23)
+      (name "N$1")
+      (class "Default")
+      (node
+        (ref "R1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 24)
+      (name "N$10")
+      (class "Default")
+      (node
+        (ref "R5")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 25)
+      (name "N$11")
+      (class "Default")
+      (node
+        (ref "R6")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 26)
+      (name "N$12")
+      (class "Default")
+      (node
+        (ref "R6")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U6")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 27)
+      (name "N$13")
+      (class "Default")
+      (node
+        (ref "R7")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 28)
+      (name "N$14")
+      (class "Default")
+      (node
+        (ref "R7")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U7")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 29)
+      (name "N$15")
+      (class "Default")
+      (node
+        (ref "R8")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U8")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 30)
+      (name "N$16")
+      (class "Default")
+      (node
+        (ref "R8")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U8")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 31)
+      (name "N$17")
+      (class "Default")
+      (node
+        (ref "C9")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U9")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 32)
+      (name "N$18")
+      (class "Default")
+      (node
+        (ref "PZ1")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U9")
+        (pin "5")
+        (pintype "OUTPUT")))
+    (net
+      (code 33)
+      (name "N$19")
+      (class "Default")
+      (node
+        (ref "PZ1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U9")
+        (pin "6")
+        (pintype "OUTPUT")))
+    (net
+      (code 34)
+      (name "N$2")
+      (class "Default")
+      (node
+        (ref "R1")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U1")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 35)
+      (name "N$20")
+      (class "Default")
+      (node
+        (ref "PZ2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U10")
+        (pin "5")
+        (pintype "OUTPUT")))
+    (net
+      (code 36)
+      (name "N$21")
+      (class "Default")
+      (node
+        (ref "PZ2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U10")
+        (pin "6")
+        (pintype "OUTPUT")))
+    (net
+      (code 37)
+      (name "N$22")
+      (class "Default")
+      (node
+        (ref "C10")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U10")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 38)
+      (name "N$23")
+      (class "Default")
+      (node
+        (ref "L_SHAKE")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U11")
+        (pin "5")
+        (pintype "OUTPUT")))
+    (net
+      (code 39)
+      (name "N$24")
+      (class "Default")
+      (node
+        (ref "L_SHAKE")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U11")
+        (pin "6")
+        (pintype "OUTPUT")))
+    (net
+      (code 40)
+      (name "N$3")
+      (class "Default")
+      (node
+        (ref "R2")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 41)
+      (name "N$4")
+      (class "Default")
+      (node
+        (ref "R2")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 42)
+      (name "N$5")
+      (class "Default")
+      (node
+        (ref "R3")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U3")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 43)
+      (name "N$6")
+      (class "Default")
+      (node
+        (ref "R3")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U3")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 44)
+      (name "N$7")
+      (class "Default")
+      (node
+        (ref "R4")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 45)
+      (name "N$8")
+      (class "Default")
+      (node
+        (ref "R4")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U4")
+        (pin "7")
+        (pintype "PASSIVE")))
+    (net
+      (code 46)
+      (name "N$9")
+      (class "Default")
+      (node
+        (ref "R5")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U5")
+        (pin "6")
+        (pintype "PASSIVE")))
+    (net
+      (code 47)
+      (name "PIEZO_10K_INV")
+      (class "Default")
+      (node
+        (ref "U10")
+        (pin "3")
+        (pintype "INPUT"))
+      (node
+        (ref "U9")
+        (pin "4")
+        (pintype "INPUT")))
+    (net
+      (code 48)
+      (name "PIEZO_10K_REF")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "9")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U10")
+        (pin "4")
+        (pintype "INPUT"))
+      (node
+        (ref "U9")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 49)
+      (name "SHAKE_DRV")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "11")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U11")
+        (pin "1")
+        (pintype "INPUT")))
+    (net
+      (code 50)
+      (name "SHAKE_PWM")
+      (class "Default")
+      (node
+        (ref "J5")
+        (pin "15")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U11")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 51)
+      (name "TMR_CH1")
+      (class "Default")
+      (node
+        (ref "T1_1")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U1")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 52)
+      (name "TMR_CH1_N")
+      (class "Default")
+      (node
+        (ref "T1_1")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U1")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 53)
+      (name "TMR_CH2")
+      (class "Default")
+      (node
+        (ref "T2")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U2")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 54)
+      (name "TMR_CH2_N")
+      (class "Default")
+      (node
+        (ref "T2")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U2")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 55)
+      (name "TMR_CH3")
+      (class "Default")
+      (node
+        (ref "T3")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U3")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 56)
+      (name "TMR_CH3_N")
+      (class "Default")
+      (node
+        (ref "T3")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U3")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 57)
+      (name "TMR_CH4")
+      (class "Default")
+      (node
+        (ref "T4")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U4")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 58)
+      (name "TMR_CH4_N")
+      (class "Default")
+      (node
+        (ref "T4")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U4")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 59)
+      (name "TMR_CH5")
+      (class "Default")
+      (node
+        (ref "T5")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U5")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 60)
+      (name "TMR_CH5_N")
+      (class "Default")
+      (node
+        (ref "T5")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U5")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 61)
+      (name "TMR_CH6")
+      (class "Default")
+      (node
+        (ref "T6")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U6")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 62)
+      (name "TMR_CH6_N")
+      (class "Default")
+      (node
+        (ref "T6")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U6")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 63)
+      (name "TMR_CH7")
+      (class "Default")
+      (node
+        (ref "T7")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U7")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 64)
+      (name "TMR_CH7_N")
+      (class "Default")
+      (node
+        (ref "T7")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U7")
+        (pin "2")
+        (pintype "INPUT")))
+    (net
+      (code 65)
+      (name "TMR_CH8")
+      (class "Default")
+      (node
+        (ref "T8")
+        (pin "3")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U8")
+        (pin "3")
+        (pintype "INPUT")))
+    (net
+      (code 66)
+      (name "TMR_CH8_N")
+      (class "Default")
+      (node
+        (ref "T8")
+        (pin "4")
+        (pintype "OUTPUT"))
+      (node
+        (ref "U8")
+        (pin "2")
+        (pintype "INPUT")))))

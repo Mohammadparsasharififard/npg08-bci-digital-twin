@@ -1,0 +1,108 @@
+ERC WARNING: Only one pin (OUTPUT pin 9/INT1 of ICM-20948/U23) attached to net IMU_INT.
+ERC WARNING: Only one pin (PASSIVE pin 52/VCAP2 of ADS1299IPAG/U15) attached to net VCAP2.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 10/IO17 of ESP32-S3-WROOM-1-N8R8/U12) attached to net SHAKE_PWM1.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 8/AUX_DA of ICM-20948/U23) attached to net NC_AUX_DA.
+ERC WARNING: Only one pin (PASSIVE pin 17/P17 of ELECTRODE-HARNESS-20P/J2) attached to net SRB1_1.
+ERC WARNING: Only one pin (PASSIVE pin 51/VCAP1 of ADS1299IPAG/U15) attached to net VCAP1.
+ERC WARNING: Only one pin (PASSIVE pin 5/P5 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH5.
+ERC WARNING: Only one pin (PASSIVE pin 11/P11 of MAG-AFE-B2B-15P/J3) attached to net SHAKE_DRV.
+ERC WARNING: Only one pin (PASSIVE pin 19/P19 of ELECTRODE-HARNESS-20P/J2) attached to net SRB2_1.
+ERC WARNING: Only one pin (PASSIVE pin 1/P1 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH1.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 36/ACLK of ADS1299IPAG/U15) attached to net ACLK.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 5/GND2 of MAX30102ETI+/U24.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 2/GND1 of ADUM1402ARWZ/U5.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 6/GND3 of MAX30102ETI+/U24.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 7/GND4 of MAX30102ETI+/U24.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 55/EPAD of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 4/GND of MCP73831T-2ACI_OT/U4.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 1/GND of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 1/GND1 of USB4105-GF-A/U1.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 2/GND2 of USB4105-GF-A/U1.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 2/GND1 of ADUM1402ARWZ/U6.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 3/GND of MLX90614ESF-DCI/U25.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 2/GND of TPS7A2033PDBVR/U8.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 2/GND of ICM-20948/U23.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 17/GND2 of ICM-20948/U23.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 18/GND3 of ICM-20948/U23.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 2/VIN- of B0505S-1WR3/U11.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 19/GND4 of ICM-20948/U23.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 20/GND5 of ICM-20948/U23.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 2/GND of TPS22965DSGR/U7.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 54/GND2 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Insufficient drive current on net GND for pin POWER-IN pin 4/GND of MAX30102ETI+/U24.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 30/GPIO2 of ADS1299IPAG/U15) attached to net LOFF_DRV.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 31/GPIO3 of ADS1299IPAG/U15) attached to net NC_GPIO3.
+ERC WARNING: Only one pin (PASSIVE pin 9/P9 of MAG-AFE-B2B-15P/J3) attached to net PIEZO_10K_REF.
+ERC WARNING: Only one pin (OUTPUT pin 35/PD_REFOUT of ADS1299IPAG/U15) attached to net REFOUT.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 7/AUX_CL of ICM-20948/U23) attached to net NC_AUX_CL.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 24/SRB1 of ADS1299IPAG/U15) attached to net SRB1.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 32/GPIO4 of ADS1299IPAG/U15) attached to net NC_GPIO4.
+ERC WARNING: Only one pin (PASSIVE pin 3/P3 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH3.
+ERC WARNING: Only one pin (PASSIVE pin 2/P2 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH2.
+ERC WARNING: Only one pin (PASSIVE pin 7/P7 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH7.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 29/GPIO1 of ADS1299IPAG/U15) attached to net LOFF_STAT.
+ERC WARNING: Only one pin (POWER-OUT pin 5/VBAT of MCP73831T-2ACI_OT/U4) attached to net VBAT.
+ERC WARNING: Only one pin (PASSIVE pin 4/P4 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH4.
+ERC WARNING: Only one pin (PASSIVE pin 5/P5 of PROG-6P/J4) attached to net BOOT.
+ERC WARNING: Only one pin (PASSIVE pin 6/P6 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH6.
+ERC WARNING: Only one pin (PASSIVE pin 10/P10 of MAG-AFE-B2B-15P/J3) attached to net LOCKIN_20K_REF.
+ERC WARNING: Only one pin (PASSIVE pin 8/P8 of MAG-AFE-B2B-15P/J3) attached to net TMR_CH8.
+ERC WARNING: Only one pin (BIDIRECTIONAL pin 25/SRB2 of ADS1299IPAG/U15) attached to net SRB2.
+ERC WARNING: Only one pin (PASSIVE pin 15/P15 of MAG-AFE-B2B-15P/J3) attached to net SHAKE_PWM.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 6/D+ of USB4105-GF-A/U1.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 7/D- of USB4105-GF-A/U1.
+ERC WARNING: Unconnected pin: PASSIVE pin 8/SBU1 of USB4105-GF-A/U1.
+ERC WARNING: Unconnected pin: PASSIVE pin 9/SBU2 of USB4105-GF-A/U1.
+ERC WARNING: Unconnected pin: OUTPUT pin 2/STAT of MCP73831T-2ACI_OT/U4.
+ERC WARNING: Unconnected pin: PASSIVE pin 4/NR of TPS7A2033PDBVR/U8.
+ERC WARNING: Unconnected pin: INPUT pin 5/CTL of B0505S-1WR3/U11.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 4/IO4 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 5/IO5 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 6/IO6 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 7/IO7 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 8/IO15 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 9/IO16 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 13/IO19 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 14/IO20 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 15/IO21 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 26/IO35 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 27/IO36 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 28/IO37 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 29/IO38 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 30/IO39 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 31/IO40 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 32/IO41 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 33/IO42 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 34/XTAL_32K_P of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 35/XTAL_32K_N of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 36/IO0_XX of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: OUTPUT pin 37/U0TXD of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: INPUT pin 38/U0RXD of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 39/IO44 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 40/IO45 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 41/SPI_CLK of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 42/SPI_D of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 43/SPI_Q of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: OUTPUT pin 44/SPI_CS0 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: OUTPUT pin 45/SPI_CS1 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 46/SPI_WP of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 47/SPI_HOLD of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 48/SPI_IO4 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 49/SPI_IO5 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 50/SPI_IO6 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 51/SPI_IO7 of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 52/SPI_DQ of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 53/SPI_DQS of ESP32-S3-WROOM-1-N8R8/U12.
+ERC WARNING: Unconnected pin: POWER-IN pin 33/AVDD2A of ADS1299IPAG/U15.
+ERC WARNING: Unconnected pin: PASSIVE pin 11/REGOUT of ICM-20948/U23.
+ERC WARNING: Unconnected pin: BIDIRECTIONAL pin 13/AP_SDA of ICM-20948/U23.
+ERC WARNING: Unconnected pin: OUTPUT pin 14/AP_SCL of ICM-20948/U23.
+ERC WARNING: Unconnected pin: OUTPUT pin 16/INT2 of ICM-20948/U23.
+ERC WARNING: Unconnected pin: POWER-IN pin 21/VDD2 of ICM-20948/U23.
+ERC WARNING: Unconnected pin: PASSIVE pin 14/IR_D_ K of MAX30102ETI+/U24.
+ERC WARNING: Unconnected pin: PASSIVE pin 15/R_D_K of MAX30102ETI+/U24.
+ERC WARNING: Unconnected pin: PASSIVE pin 16/IR_D_A of MAX30102ETI+/U24.
+ERC WARNING: Unconnected pin: PASSIVE pin 17/R_D_A of MAX30102ETI+/U24.
+ERC INFO: 105 warnings found while running ERC.
+ERC INFO: 0 errors found while running ERC.
+

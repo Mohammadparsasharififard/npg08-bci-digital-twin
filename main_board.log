@@ -1,0 +1,90 @@
+WARNING: KICAD6_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD9_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD10_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD8_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD7_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: KICAD_SYMBOL_DIR environment variable is missing, so the default KiCad symbol libraries won't be searched. @ [/home/z/my-project/npg08/<frozen importlib._bootstrap_external>:999=>/home/z/my-project/npg08/<frozen importlib._bootstrap>:488]
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+WARNING: fp-lib-table file was not found. Component footprints are not available.
+ERROR: No footprint for USB4105-GF-A/U1 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 5.1k/R1 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 5.1k/R2 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for MCP73831T-2ACI_OT/U4 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 2k/R3 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for TPS22965DSGR/U7 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for TPS7A2033PDBVR/U8 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 1u/C1 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 1u/C2 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for B0505S-1WR3/U11 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for ESP32-S3-WROOM-1-N8R8/U12 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for ASTX-H10.000MHZ-T/U13 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 10n/C3 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for ADS1299IPAG/U15 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for ADUM1402ARWZ/U5 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for ADUM1402ARWZ/U6 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 1M/R8 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 4.7k/R6 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for 4.7k/R7 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for ICM-20948/U23 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for MAX30102ETI+/U24 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for MLX90614ESF-DCI/U25 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for ELECTRODE-HARNESS-20P/J2 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for MAG-AFE-B2B-15P/J3 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+ERROR: No footprint for PROG-6P/J4 added at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Missing tag on USB4105-GF-A instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag Z7O1PkMOYj generated for USB4105-GF-A.
+WARNING: Missing tag on 5.1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag 0BZLNPQG86 generated for 5.1k.
+WARNING: Missing tag on 5.1k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag 7KPiTTNiZ3 generated for 5.1k.
+WARNING: Missing tag on MCP73831T-2ACI_OT instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag 4c5phftrN7 generated for MCP73831T-2ACI_OT.
+WARNING: Missing tag on 2k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag Dn1bZe7KrL generated for 2k.
+WARNING: Missing tag on TPS22965DSGR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag S3h4b1nQjk generated for TPS22965DSGR.
+WARNING: Missing tag on TPS7A2033PDBVR instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag 5vnF6dEWfN generated for TPS7A2033PDBVR.
+WARNING: Missing tag on 1u instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag DE3QrtKUWF generated for 1u.
+WARNING: Missing tag on 1u instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag CSRG1ng2nM generated for 1u.
+WARNING: Missing tag on B0505S-1WR3 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag 7vQXuIsPMC generated for B0505S-1WR3.
+WARNING: Missing tag on ESP32-S3-WROOM-1-N8R8 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag IKkZgGlSbM generated for ESP32-S3-WROOM-1-N8R8.
+WARNING: Missing tag on ASTX-H10.000MHZ-T instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag Pjftm2IbVx generated for ASTX-H10.000MHZ-T.
+WARNING: Missing tag on 10n instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag _O2PBZdxD2 generated for 10n.
+WARNING: Missing tag on ADS1299IPAG instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag bUzkMbe0sU generated for ADS1299IPAG.
+WARNING: Missing tag on ADUM1402ARWZ instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag 6cP0xXzyRF generated for ADUM1402ARWZ.
+WARNING: Missing tag on ADUM1402ARWZ instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag fDod0io2HP generated for ADUM1402ARWZ.
+WARNING: Missing tag on 1M instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag BkkXEk5QT3 generated for 1M.
+WARNING: Missing tag on 4.7k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag I63T0mWW9N generated for 4.7k.
+WARNING: Missing tag on 4.7k instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag Qrqsdwqi3W generated for 4.7k.
+WARNING: Missing tag on ICM-20948 instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag 31HoyysULf generated for ICM-20948.
+WARNING: Missing tag on MAX30102ETI+ instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag UiCcCEVvRn generated for MAX30102ETI+.
+WARNING: Missing tag on MLX90614ESF-DCI instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag gZ6WTNbKQk generated for MLX90614ESF-DCI.
+WARNING: Missing tag on ELECTRODE-HARNESS-20P instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag VkGgJhDBZC generated for ELECTRODE-HARNESS-20P.
+WARNING: Missing tag on MAG-AFE-B2B-15P instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag uhcHt6k6lJ generated for MAG-AFE-B2B-15P.
+WARNING: Missing tag on PROG-6P instantiated at /home/z/my-project/npg08/hardware/skidl_parts.py:27.
+WARNING: Random tag B3kJOTrtmx generated for PROG-6P.
+WARNING: Missing tag on  instantiated at /home/z/my-project/npg08/<frozen importlib._bootstrap>:488.
+INFO: 56 warnings found while generating netlist.
+INFO: 25 errors found while generating netlist.
+

@@ -1,0 +1,38 @@
+section,part_number,description,qty,prototype_unit_usd,prototype_ext_usd,production_1k_unit_usd,production_1k_ext_usd
+main,ESP32-S3-WROOM-1-N8R8,"MCU module, Wi-Fi/BLE, 8 MB PSRAM",1,3.50,3.50,2.20,2.20
+main,ADS1299IPAG,8-ch 24-bit low-noise EEG AFE (TQFP-64),1,19.50,19.50,12.50,12.50
+main,ADUM1402ARWZ,quad digital isolator 3 fwd + 1 rev,2,5.80,11.60,3.40,6.80
+main,B0505S-1WR3,isolated 1 W DC/DC (analog domain supply),1,3.20,3.20,1.80,1.80
+main,ASTX-H10.000MHZ-T,10 MHz TCXO (shared hardware clock),1,0.90,0.90,0.45,0.45
+main,ICM-20948,9-axis IMU (gyro+accel+magnetometer),1,2.60,2.60,1.50,1.50
+main,MAX30102ETI+,fNIRS optical front-end (660/880 nm),1,2.90,2.90,1.60,1.60
+main,MLX90614ESF-DCI,IR forehead thermal sensor (I2C),1,4.20,4.20,2.40,2.40
+main,MCP73831T-2ACI/OT,Li-ion charger 500 mA,1,0.50,0.50,0.25,0.25
+main,TPS22965DSGR,load switch VBUS -> +5 V,1,0.55,0.55,0.30,0.30
+main,TPS7A2033PDBVR,200 mA low-noise 3.3 V LDO,1,0.60,0.60,0.28,0.28
+main,USB4105-GF-A,USB-C receptacle,1,0.60,0.60,0.32,0.32
+main,ELECTRODE-HARNESS-20P,electrode harness FPC connector,1,0.40,0.40,0.18,0.18
+main,MAG-AFE-B2B-15P,magnetic AFE board-to-board connector,1,0.40,0.40,0.18,0.18
+main,PROG-6P,programming header,1,0.30,0.30,0.12,0.12
+main,PASSIVES-SET,R/C/L passives (approx. 60 pieces),1,1.20,1.20,0.35,0.35
+main,PCB-4L-MAIN,"4-layer main PCB (100x80 mm, ENIG)",1,18.00,18.00,4.20,4.20
+mag,TMR2901,TMR linear magnetic sensor,8,4.50,36.00,2.60,20.80
+mag,INA333AIDGKR,zero-drift low-noise in-amp,8,3.10,24.80,1.70,13.60
+mag,DRV2700RGPR,piezo driver with 105 V boost,2,4.80,9.60,2.60,5.20
+mag,DRV8837CDSGR,H-bridge for the shaking coil,1,1.10,1.10,0.55,0.55
+mag,PZT-5A-STACK,anti-phase stacked piezo actuator,2,8.50,17.00,4.20,8.40
+mag,METGLAS-2714A,Metglas flux concentrator set (2 halves),1,25.00,25.00,12.00,12.00
+mag,SHAKE-COIL,orthogonal magnetic shaking coil,1,6.00,6.00,2.50,2.50
+mag,PCB-4L-MAG,4-layer magnetic AFE PCB (60x40 mm),1,9.00,9.00,2.20,2.20
+mag,PASSIVES-SET,AFE passives (approx. 30 pieces),1,0.80,0.80,0.25,0.25
+system,NANOCRYST-FOIL-KIT,nanocrystalline shielding foil kit,1,35.00,35.00,15.00,15.00
+system,CANCELLATION-COILS,active Earth-field cancellation coil set,1,12.00,12.00,5.50,5.50
+system,SEMI-DRY-ELECTRODE,non-magnetic semi-dry electrode (self-hydrating),16,4.50,72.00,1.20,19.20
+system,ELECTRODE-RESERVOIR,sterile saline reservoir per electrode,16,0.60,9.60,0.15,2.40
+system,ENCLOSURE-3DP,3D-printed wearable enclosure (batch of 1),1,45.00,45.00,8.00,8.00
+system,BATTERY-104040,Li-po battery 2000 mAh 3.7 V,1,8.50,8.50,4.00,4.00
+system,ASSEMBLY-PROTO,"assembly labor, stencil, rework (prototype)",1,90.00,90.00,12.00,12.00
+
+TOTAL,,,,,472.35,,167.03
+BUDGET,,,,,700.00,,300.00
+HEADROOM,,,,,227.65,,132.97
